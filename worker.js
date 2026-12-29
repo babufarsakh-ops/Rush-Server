@@ -5,7 +5,6 @@ export default {
     // Your code goes here
   }
 };
-Amr Alshurman✅
 export default {
   async fetch(request, env) {
     const cors = {
