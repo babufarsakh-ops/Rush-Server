@@ -1,12 +1,5 @@
 export default {
   async fetch(request, env) {
-    export default {
-  async fetch(request, env) {
-    // Your code goes here
-  }
-};
-export default {
-  async fetch(request, env) {
     const cors = {
       "Access-Control-Allow-Origin": "*",
       "Access-Control-Allow-Methods": "POST, OPTIONS",
@@ -73,7 +66,5 @@ If unsure of a playable link, provide the official game website.`
         { status: 500, headers: cors }
       );
     }
-  }
-};
   }
 };
